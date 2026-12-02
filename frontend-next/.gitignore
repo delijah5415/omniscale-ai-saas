@@ -1,0 +1,8 @@
+.next/
+node_modules/
+.env.local
+.env.*.local
+out/
+
+# TypeScript build cache
+tsconfig.tsbuildinfo
